@@ -1,16 +1,18 @@
 /* ─── Typography system ─── */
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: var(--font-display);
-  font-weight: 700;
-  letter-spacing: var(--tracking-heading);
-  line-height: var(--leading-tight);
-  color: var(--text);
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: var(--tracking-heading);
+    line-height: var(--leading-tight);
+    color: var(--text);
+  }
 }
 
 .font-display {

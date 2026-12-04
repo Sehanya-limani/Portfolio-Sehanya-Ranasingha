@@ -7,10 +7,10 @@ const faces = [
   "rotateX(-90deg) translateZ(28px)",
 ];
 
-export default function CubeSpinner() {
+export default function CubeSpinner({ className = "-top-4 -left-4" }: { className?: string }) {
   return (
     <div
-      className="cube-spinner pointer-events-none absolute -bottom-6 -right-6 h-16 w-16 opacity-60"
+      className={`cube-spinner pointer-events-none absolute h-16 w-16 opacity-60 ${className}`}
       aria-hidden
     >
       <div className="relative h-full w-full" style={{ transformStyle: "preserve-3d" }}>

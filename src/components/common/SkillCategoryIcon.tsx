@@ -1,10 +1,24 @@
-import { Globe, Server, Database, Wrench, Code2, Laptop } from "lucide-react";
+import {
+  Code2,
+  Database,
+  FlaskConical,
+  Globe,
+  Laptop,
+  Palette,
+  Server,
+  Terminal,
+  Wrench,
+} from "lucide-react";
 import type { SkillCategory } from "../../data/skills";
 
 const icons: Record<string, typeof Globe> = {
+  Languages: Code2,
   Frontend: Globe,
   Backend: Server,
   Database: Database,
+  "Testing & API": FlaskConical,
+  "DevOps & Monitoring": Terminal,
+  "Design & Delivery": Palette,
   Tools: Wrench,
   Programming: Code2,
   Other: Laptop,

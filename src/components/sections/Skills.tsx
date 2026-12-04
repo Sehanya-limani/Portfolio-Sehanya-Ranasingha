@@ -17,8 +17,18 @@ export default function Skills() {
       />
 
       <div className="card-grid card-grid-3">
-        {skillCategories.map((category) => (
-          <Reveal key={category.title}>
+        {skillCategories.map((category, index) => {
+          const isOrphanLast =
+            index === skillCategories.length - 1 && skillCategories.length % 3 === 1;
+          return (
+          <Reveal
+            key={category.title}
+            className={
+              isOrphanLast
+                ? "sm:col-span-2 sm:mx-auto sm:w-full sm:max-w-[calc(50%-0.75rem)] lg:col-span-1 lg:col-start-2 lg:max-w-none"
+                : ""
+            }
+          >
             <Card3D className="h-full">
               <div className="skill-category-card premium-card hover-lift flex h-full flex-col overflow-hidden">
                 <div
@@ -43,7 +53,8 @@ export default function Skills() {
               </div>
             </Card3D>
           </Reveal>
-        ))}
+          );
+        })}
       </div>
     </Section>
   );

@@ -56,7 +56,7 @@ export default function Hero() {
                 {heroData.name}
               </h1>
 
-              <div className="animate-fade-up animate-fade-up-delay-2 min-h-[2.5rem]">
+              <div className="animate-fade-up animate-fade-up-delay-2 flex min-h-[2.5rem] items-center justify-center lg:justify-start">
                 <AnimatedText />
               </div>
 
@@ -66,17 +66,13 @@ export default function Hero() {
             </div>
 
             <div className="hero-actions animate-fade-up animate-fade-up-delay-4">
-              <a href={socialLinks.email}>
-                <button type="button" className="btn-primary text-sm sm:text-base">
-                  <Mail size={18} strokeWidth={2.5} />
-                  Email Me
-                </button>
+              <a href={socialLinks.email} className="btn-primary text-sm sm:text-base">
+                <Mail size={18} strokeWidth={2.5} />
+                Email Me
               </a>
-              <a href="#projects">
-                <button type="button" className="btn-secondary text-sm sm:text-base">
-                  <ChevronRight size={18} />
-                  View Projects
-                </button>
+              <a href="#projects" className="btn-secondary text-sm sm:text-base">
+                <ChevronRight size={18} />
+                View Projects
               </a>
             </div>
 

@@ -34,8 +34,9 @@ export default function Contact() {
   const onSubmit = (data: ContactForm) => {
     const subject = encodeURIComponent(data.subject);
     const body = encodeURIComponent(`${data.message}\n\nFrom: ${data.email}`);
-
-    window.location.href = `mailto:${contactInfo.email}?subject=${subject}&body=${body}`;
+    const mailtoLink = document.createElement("a");
+    mailtoLink.href = `mailto:${contactInfo.email}?subject=${subject}&body=${body}`;
+    mailtoLink.click();
     reset();
   };
 
@@ -62,17 +63,17 @@ export default function Contact() {
                   <div className="card-header-icon">
                     <Icon className="h-4 w-4 text-cyan-400" />
                   </div>
-                  <div>
+                  <div className="min-w-0 flex-1">
                     <p className="section-label text-[10px] text-slate-500">{label}</p>
                     {href ? (
                       <a
                         href={href}
-                        className="text-sm font-medium text-white transition hover:text-cyan-400"
+                        className="mt-1 block break-words text-sm font-medium text-white transition hover:text-cyan-400"
                       >
                         {value}
                       </a>
                     ) : (
-                      <p className="text-sm font-medium text-white">{value}</p>
+                      <p className="mt-1 break-words text-sm font-medium text-white">{value}</p>
                     )}
                   </div>
                 </div>

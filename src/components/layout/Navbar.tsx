@@ -76,13 +76,11 @@ export default function Navbar() {
               </nav>
 
               <div className="navbar-right">
-                <a href="#contact" className="hidden sm:inline-flex">
-                  <button
-                    type="button"
-                    className="btn-primary rounded-lg px-4 py-2 text-xs sm:text-sm"
-                  >
-                    Contact Me
-                  </button>
+                <a
+                  href="#contact"
+                  className="btn-primary hidden rounded-lg px-4 py-2 text-xs sm:inline-flex sm:text-sm"
+                >
+                  Contact Me
                 </a>
                 <button
                   type="button"
@@ -128,11 +126,13 @@ export default function Navbar() {
                   </motion.a>
                 );
               })}
-              <a href="#contact" onClick={() => setMobileOpen(false)} className="mt-6">
-                <button type="button" className="btn-primary">
-                  <Mail size={18} />
-                  Contact Me
-                </button>
+              <a
+                href="#contact"
+                onClick={() => setMobileOpen(false)}
+                className="btn-primary mt-6"
+              >
+                <Mail size={18} />
+                Contact Me
               </a>
             </nav>
           </motion.div>

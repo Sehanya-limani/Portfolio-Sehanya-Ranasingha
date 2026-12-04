@@ -15,18 +15,15 @@ import ScrollToTop from "./components/common/ScrollToTop";
 import SmoothScroll from "./components/common/SmoothScroll";
 import LoadingScreen from "./components/common/LoadingScreen";
 import CursorGlow from "./components/common/CursorGlow";
-import useScrollReveal from "./hooks/useScrollReveal";
 
 function App() {
   const [loading, setLoading] = useState(true);
   const [loaderLeaving, setLoaderLeaving] = useState(false);
 
-  useScrollReveal();
-
   useEffect(() => {
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const displayTime = reduceMotion ? 150 : 2100;
-    const exitTime = reduceMotion ? 0 : 650;
+    const displayTime = reduceMotion ? 100 : 900;
+    const exitTime = reduceMotion ? 0 : 450;
 
     const leaveTimer = window.setTimeout(() => {
       setLoaderLeaving(true);

@@ -40,7 +40,7 @@ export const projects: Project[] = [
   },
   {
     id: 3,
-    title: "Low Portal",
+    title: "Law Portal",
     description: "A legal information portal with structured service and API workflows.",
     longDescription:
       "Contributed to a team project for organizing law-related information and services through a React interface, backend APIs, and NLP-assisted functionality.",

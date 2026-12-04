@@ -1,20 +1,28 @@
-import { useEffect, useState, type ReactNode } from "react";
+import { useSyncExternalStore, type ReactNode } from "react";
 import HeroScene from "./HeroScene";
 
 interface HeroSceneWrapperProps {
   children?: ReactNode;
 }
 
-export default function HeroSceneWrapper({ children }: HeroSceneWrapperProps) {
-  const [enabled, setEnabled] = useState(false);
+function subscribe(callback: () => void) {
+  const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+  media.addEventListener("change", callback);
+  window.addEventListener("resize", callback);
+  return () => {
+    media.removeEventListener("change", callback);
+    window.removeEventListener("resize", callback);
+  };
+}
 
-  useEffect(() => {
-    const prefersReduced = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-    const isDesktop = window.innerWidth >= 768;
-    setEnabled(isDesktop && !prefersReduced);
-  }, []);
+function getSnapshot() {
+  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const isDesktop = window.innerWidth >= 768;
+  return isDesktop && !prefersReduced;
+}
+
+export default function HeroSceneWrapper({ children }: HeroSceneWrapperProps) {
+  const enabled = useSyncExternalStore(subscribe, getSnapshot, () => false);
 
   return (
     <>
