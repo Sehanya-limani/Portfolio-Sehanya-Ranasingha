@@ -82,12 +82,12 @@ export const projects: Project[] = [
     description:
       "Web platform for Ayurvedic service information, user access, and digital health-related workflows.",
     longDescription:
-      "Full stack Ayurvedic platform built around service discovery, user access, and digital health-related workflows with reusable React interfaces and backend data handling.",
-    demoHighlights: ["Service discovery", "User workflows", "Full stack web"],
+      "Full stack Ayurvedic platform built around service discovery, user access, and digital health-related workflows using an HTML/CSS frontend and a Spring Boot backend.",
+    demoHighlights: ["Service discovery", "User workflows", "Spring Boot API"],
     previewImage:
       "https://opengraph.githubassets.com/1/Sehanya-limani/ayurwedaweb",
     previewAlt: "GitHub preview for the AyurLink repository",
-    techStack: ["React", "Node.js", "MongoDB", "GitHub"],
+    techStack: ["HTML", "CSS", "Spring Boot"],
     category: "Full Stack Web App",
     categoryClass: "bg-teal-500/10 border-teal-500/20 text-teal-300",
     icon: "AL",
