@@ -8,7 +8,6 @@ import {
   SiNodedotjs,
   SiPostgresql,
   SiMysql,
-  SiMongodb,
   SiGit,
   SiDocker,
   SiPostman,
@@ -28,7 +27,7 @@ import {
 } from "react-icons/si";
 import { FaJava, FaCode, FaPalette, FaLightbulb, FaUsers } from "react-icons/fa";
 import { VscVscode } from "react-icons/vsc";
-import { TbApi } from "react-icons/tb";
+import { TbApi, TbBrandAmazon, TbBrandAzure } from "react-icons/tb";
 
 const skillIconMap: Record<string, IconType> = {
   React: SiReact,
@@ -41,9 +40,10 @@ const skillIconMap: Record<string, IconType> = {
   "Node.js": SiNodedotjs,
   PostgreSQL: SiPostgresql,
   MySQL: SiMysql,
-  MongoDB: SiMongodb,
   Git: SiGit,
   Docker: SiDocker,
+  AWS: TbBrandAmazon,
+  "Microsoft Azure": TbBrandAzure,
   "VS Code": VscVscode,
   Postman: SiPostman,
   Python: SiPython,

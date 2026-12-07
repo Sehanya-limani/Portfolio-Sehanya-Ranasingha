@@ -8,8 +8,6 @@ export const projects: Project[] = [
     longDescription:
       "A recruitment platform with resume analysis, intelligent job matching, applicant tracking, and interview management workflows.",
     demoHighlights: ["Resume analysis", "Job matching", "Applicant tracking"],
-    previewImage: "https://opengraph.githubassets.com/1/Sehanya-limani/Skill-Match-AI",
-    previewAlt: "GitHub preview for the SkillMatch AI repository",
     techStack: ["Java", "Spring Boot", "React", "AI"],
     category: "AI Job Platform",
     categoryClass: "bg-cyan-500/10 border-cyan-500/20 text-cyan-300",
@@ -26,9 +24,6 @@ export const projects: Project[] = [
     longDescription:
       "Contributed to a responsive commerce frontend focused on reusable React components, product discovery, cart management, and a clear customer checkout journey.",
     demoHighlights: ["Product discovery", "Cart management", "Responsive checkout"],
-    previewImage: "/images/phy6master-demo.svg",
-    previewAlt: "Phy6Master commerce interface preview",
-    demoUrl: "/images/phy6master-demo.svg",
     github: "https://github.com/jmaleesha12/Group29-Phy6Master",
     techStack: ["React", "TypeScript", "Tailwind CSS", "Framer Motion"],
     category: "E-Commerce UI",
@@ -45,9 +40,6 @@ export const projects: Project[] = [
     longDescription:
       "Contributed to a team project for organizing law-related information and services through a React interface, backend APIs, and NLP-assisted functionality.",
     demoHighlights: ["Legal service flow", "API integration", "NLP features"],
-    previewImage:
-      "https://opengraph.githubassets.com/1/viduthranaweera2001/law-portal-262-api",
-    previewAlt: "GitHub preview for the Low Portal API repository",
     techStack: ["React", "Python", "FastAPI", "NLP"],
     category: "Full Stack Team Project",
     categoryClass: "bg-violet-500/10 border-violet-500/20 text-violet-300",
@@ -69,9 +61,6 @@ export const projects: Project[] = [
     categoryClass: "bg-emerald-500/10 border-emerald-500/20 text-emerald-300",
     icon: "M",
     iconGradient: "from-emerald-400 to-teal-600",
-    previewImage:
-      "https://opengraph.githubassets.com/1/MEDZO-pharmacy/medzo-frontend",
-    previewAlt: "GitHub preview for the MEDZO frontend repository",
     github: "https://github.com/MEDZO-pharmacy",
     contribution: "Contribution Project",
     gradient: "from-emerald-500/25 via-teal-500/15 to-cyan-600/20",
@@ -84,9 +73,6 @@ export const projects: Project[] = [
     longDescription:
       "Full stack Ayurvedic platform built around service discovery, user access, and digital health-related workflows using an HTML/CSS frontend and a Spring Boot backend.",
     demoHighlights: ["Service discovery", "User workflows", "Spring Boot API"],
-    previewImage:
-      "https://opengraph.githubassets.com/1/Sehanya-limani/ayurwedaweb",
-    previewAlt: "GitHub preview for the AyurLink repository",
     techStack: ["HTML", "CSS", "Spring Boot"],
     category: "Full Stack Web App",
     categoryClass: "bg-teal-500/10 border-teal-500/20 text-teal-300",

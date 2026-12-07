@@ -59,7 +59,6 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: "PostgreSQL" },
       { name: "MySQL" },
-      { name: "MongoDB" },
     ],
   },
   {
@@ -83,6 +82,8 @@ export const skillCategories: SkillCategory[] = [
       { name: "Git" },
       { name: "GitHub" },
       { name: "Docker" },
+      { name: "AWS" },
+      { name: "Microsoft Azure" },
       { name: "Kafka" },
       { name: "Grafana" },
       { name: "VS Code" },

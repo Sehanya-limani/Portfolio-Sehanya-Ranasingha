@@ -11,12 +11,7 @@ import Reveal from "../common/Reveal";
 
 export default function Projects() {
   const reduceMotion = useReducedMotion();
-  const [failedImages, setFailedImages] = useState<Record<number, boolean>>({});
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
-
-  const markImageFailed = (id: number) => {
-    setFailedImages((prev) => (prev[id] ? prev : { ...prev, [id]: true }));
-  };
 
   useEffect(() => {
     if (!selectedProject) return;
@@ -87,44 +82,21 @@ export default function Projects() {
                       )}
                     </div>
 
-                    <div className="mt-auto rounded-[1.1rem] border border-white/10 bg-slate-950/35 p-3 shadow-inner shadow-black/20 backdrop-blur-sm">
-                      {project.previewImage && !failedImages[project.id] ? (
-                        <img
-                          src={project.previewImage}
-                          alt={project.previewAlt ?? `${project.title} preview`}
-                          loading="lazy"
-                          onError={() => markImageFailed(project.id)}
-                          className="project-demo-image rounded-[0.9rem]"
-                        />
-                      ) : (
-                        <div className="project-demo-fallback flex flex-col justify-between rounded-[0.9rem] bg-slate-950/50 p-4">
-                          <div className="flex items-center justify-between text-[11px] uppercase tracking-[0.18em] text-white/65">
-                            <span>Live layout</span>
-                            <span>{project.icon ?? "UI"}</span>
-                          </div>
-                          <div className="space-y-3">
-                            <div className="h-3 w-24 rounded-full bg-white/20" />
-                            <div className="h-20 rounded-2xl bg-white/10" />
-                            <div className="grid grid-cols-3 gap-3">
-                              <div className="h-16 rounded-2xl bg-white/10" />
-                              <div className="h-16 rounded-2xl bg-white/10" />
-                              <div className="h-16 rounded-2xl bg-white/10" />
-                            </div>
-                          </div>
-                        </div>
-                      )}
-                    </div>
-
                     {project.demoHighlights && (
-                      <div className="flex flex-wrap gap-2">
-                        {project.demoHighlights.map((item) => (
-                          <span
-                            key={item}
-                            className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] text-slate-200"
-                          >
-                            {item}
-                          </span>
-                        ))}
+                      <div className="mt-auto rounded-[1.1rem] border border-white/10 bg-slate-950/35 p-4 shadow-inner shadow-black/20 backdrop-blur-sm">
+                        <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/55">
+                          Key capabilities
+                        </p>
+                        <div className="flex flex-wrap gap-2">
+                          {project.demoHighlights.map((item) => (
+                            <span
+                              key={item}
+                              className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] text-slate-200"
+                            >
+                              {item}
+                            </span>
+                          ))}
+                        </div>
                       </div>
                     )}
                   </div>
@@ -170,16 +142,6 @@ export default function Projects() {
                       >
                         <ExternalLink size={14} />
                         Live Demo
-                      </a>
-                    ) : project.demoUrl ? (
-                      <a
-                        href={project.demoUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="project-action project-action--primary"
-                      >
-                        <ExternalLink size={14} />
-                        Demo Preview
                       </a>
                     ) : (
                       <button
@@ -244,17 +206,6 @@ export default function Projects() {
               <h3 id="project-modal-title" className="mt-3 text-2xl font-bold text-white">
                 {selectedProject.title}
               </h3>
-
-              {selectedProject.previewImage && !failedImages[selectedProject.id] && (
-                <div className="mt-5 overflow-hidden rounded-2xl border border-white/10 bg-slate-950/50 p-2">
-                  <img
-                    src={selectedProject.previewImage}
-                    alt={selectedProject.previewAlt ?? `${selectedProject.title} preview`}
-                    onError={() => markImageFailed(selectedProject.id)}
-                    className="project-demo-image rounded-xl"
-                  />
-                </div>
-              )}
 
               <p className="mt-5 text-sm leading-relaxed text-slate-300 sm:text-base">
                 {selectedProject.longDescription ?? selectedProject.description}
