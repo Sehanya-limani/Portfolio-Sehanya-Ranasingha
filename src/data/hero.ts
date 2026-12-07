@@ -14,7 +14,8 @@ export const heroData: HeroData = {
 
   resume: "/resume/resume.pdf",
 
-  profile: "/images/profile.jpeg",
+  // Vite resolves this correctly on GitHub Pages project sites and custom domains.
+  profile: `${import.meta.env.BASE_URL}images/profile.jpeg`,
 
   techBadges: [
     "React",
